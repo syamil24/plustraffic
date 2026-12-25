@@ -75,13 +75,13 @@ python tests/test_eta.py
 
 ## Deploy on a VPS
 
-A 4 GB / 4 vCPU Ubuntu VPS is enough. nginx serves the static website and proxies `/api/` to the local Python server. Live TomTom calls still happen only when a user presses **Check live traffic**. There is no background poller.
+A 4 GB / 4 vCPU Ubuntu VPS is enough. Caddy serves the static website and proxies `/api/` to the local Python server. Live TomTom calls still happen only when a user presses **Check live traffic**. There is no background poller.
 
 ### 1. Install packages
 
 ```
 sudo apt update
-sudo apt install -y python3 nginx chromium-browser git
+sudo apt install -y python3 chromium-browser git
 ```
 
 If `chromium-browser` is unavailable, install `chromium` or Google Chrome and set `PLUS_BROWSER` to that binary.
@@ -138,39 +138,38 @@ sudo systemctl status plustraffic
 
 The Python server listens on `127.0.0.1:8080` only.
 
-### 4. Put nginx in front
+### 4. Put Caddy in front
 
-Create `/etc/nginx/sites-available/plustraffic`:
+Add this site to the existing Caddyfile, usually `/etc/caddy/Caddyfile`:
 
 ```
-server {
-    listen 80;
-    server_name your.domain.or.ip;
+your.domain.or.ip {
+    encode gzip
+    root * /opt/plustraffic/web
 
-    root /opt/plustraffic/web;
-    index index.html;
-
-    location /api/ {
-        proxy_pass http://127.0.0.1:8080;
-        proxy_read_timeout 120s;
-        proxy_set_header Host $host;
+    handle /api/* {
+        reverse_proxy 127.0.0.1:8080 {
+            transport http {
+                read_timeout 120s
+            }
+        }
     }
 
-    location / {
-        try_files $uri $uri/ /index.html;
+    handle {
+        try_files {path} /index.html
+        file_server
     }
 }
 ```
 
-Enable it:
+Reload Caddy:
 
 ```
-sudo ln -s /etc/nginx/sites-available/plustraffic /etc/nginx/sites-enabled/plustraffic
-sudo nginx -t
-sudo systemctl reload nginx
+sudo caddy validate --config /etc/caddy/Caddyfile
+sudo systemctl reload caddy
 ```
 
-Open `http://your.domain.or.ip`. For HTTPS, point a domain at the VPS and run Certbot.
+Open `https://your.domain`. Caddy obtains the HTTPS certificate after the domain points at the VPS.
 
 ### 5. Update later
 
