@@ -1,0 +1,77 @@
+{
+  "name": "PLUS NSE Southern Route: Taman Panchor Jaya to Johor Bahru",
+  "timezone": "Asia/Kuala_Lumpur",
+  "origin": {
+    "id": "panchor",
+    "name": "Taman Panchor Jaya",
+    "lat": 2.73224,
+    "lon": 101.99681
+  },
+  "destinations": {
+    "city": {
+      "id": "jb_city",
+      "name": "Johor Bahru city centre",
+      "lat": 1.4578,
+      "lon": 103.764
+    },
+    "ciq": {
+      "id": "ciq",
+      "name": "CIQ / Sultan Iskandar",
+      "lat": 1.4625,
+      "lon": 103.7692
+    }
+  },
+  "entries": {
+    "seremban": "seremban",
+    "senawang": "senawang"
+  },
+  "firstMile": {
+    "from": "panchor",
+    "southboundEntries": ["seremban", "senawang"],
+    "northboundExits": ["seremban", "senawang"],
+    "note": "Local roads from Taman Panchor Jaya to PLUS Seremban Exit 218 or Senawang Exit 220"
+  },
+  "lastMile": {
+    "highwayEnd": "pandan",
+    "destinations": ["jb_city", "ciq"],
+    "via": "EDL",
+    "note": "Pandan to JB city centre or CIQ / Sultan Iskandar; CIQ queueing is often the largest last-mile delay"
+  },
+  "nodes": [
+    {"id": "panchor", "name": "Taman Panchor Jaya", "km": null, "lat": 2.73224, "lon": 101.99681, "kind": "origin", "aliases": ["panchor jaya", "panchor"]},
+    {"id": "seremban", "name": "Seremban", "exit": 218, "km": 262.9, "lat": 2.714361, "lon": 101.915977, "kind": "interchange", "lanes": 7, "plaza": true, "demand": "high", "aliases": ["seremban", "sbn"]},
+    {"id": "port_dickson", "name": "Port Dickson", "exit": 219, "km": 259.4, "lat": 2.690211, "lon": 101.932930, "kind": "interchange", "lanes": 6, "plaza": true, "demand": "medium", "aliases": ["port dickson", "p/dickson", "pd"]},
+    {"id": "senawang", "name": "Senawang", "exit": 220, "km": 256.15, "lat": 2.685705, "lon": 101.965698, "kind": "interchange", "lanes": 6, "plaza": true, "demand": "high", "aliases": ["senawang", "swg"]},
+    {"id": "pedas_linggi", "name": "Pedas/Linggi", "exit": 223, "km": 239.7, "lat": 2.56715, "lon": 102.04473, "kind": "interchange", "lanes": 6, "plaza": true, "demand": "medium", "aliases": ["pedas linggi", "pedas", "linggi", "rembau"]},
+    {"id": "simpang_ampat", "name": "Simpang Ampat", "exit": 227, "km": 216.9, "lat": 2.446918, "lon": 102.183823, "kind": "interchange", "lanes": 6, "plaza": true, "demand": "medium", "aliases": ["simpang ampat", "spg ampat", "alor gajah"]},
+    {"id": "ayer_keroh", "name": "Ayer Keroh", "exit": 231, "km": 195.4, "lat": 2.300183, "lon": 102.310478, "kind": "interchange", "lanes": 6, "plaza": true, "demand": "high", "aliases": ["ayer keroh", "air keroh", "melaka", "malacca"]},
+    {"id": "jasin", "name": "Jasin", "exit": 233, "km": 180.6, "lat": 2.263733, "lon": 102.433739, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "low", "aliases": ["jasin"]},
+    {"id": "tangkak", "name": "Tangkak", "exit": 235, "km": 169.2, "lat": 2.24, "lon": 102.53, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "medium", "aliases": ["tangkak", "ledang"]},
+    {"id": "bukit_gambir", "name": "Bukit Gambir", "exit": 236, "km": 157.1, "lat": 2.19, "lon": 102.62, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "low", "aliases": ["bukit gambir"]},
+    {"id": "pagoh", "name": "Pagoh", "exit": 238, "km": 142.3, "lat": 2.1314, "lon": 102.7325, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "medium", "aliases": ["pagoh", "muar"]},
+    {"id": "yong_peng_u", "name": "Yong Peng Utara", "exit": 241, "km": 99.3, "lat": 2.002915, "lon": 103.046234, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "high", "aliases": ["yong peng utara", "yong peng (u)", "yong peng u", "yong peng"]},
+    {"id": "yong_peng_s", "name": "Yong Peng Selatan", "exit": 242, "km": 94.55, "lat": 1.998226, "lon": 103.078484, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "high", "aliases": ["yong peng selatan", "yong peng (s)", "yong peng s"]},
+    {"id": "ayer_hitam", "name": "Ayer Hitam", "exit": 244, "km": 80.22, "lat": 1.930415, "lon": 103.186134, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "high", "aliases": ["ayer hitam", "air hitam"]},
+    {"id": "machap", "name": "Machap", "exit": 245, "km": 72.69, "lat": 1.884159, "lon": 103.242004, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "medium", "aliases": ["machap"]},
+    {"id": "simpang_renggam", "name": "Simpang Renggam", "exit": 247, "km": 58.78, "lat": 1.8, "lon": 103.32, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "medium", "aliases": ["simpang renggam", "spg renggam"]},
+    {"id": "sedenak", "name": "Sedenak", "exit": 250, "km": 41.35, "lat": 1.710243, "lon": 103.449066, "kind": "interchange", "lanes": 4, "plaza": true, "demand": "low", "aliases": ["sedenak"]},
+    {"id": "kulai", "name": "Kulai", "exit": 252, "km": 27.81, "lat": 1.65, "lon": 103.56, "kind": "interchange", "lanes": 6, "plaza": true, "demand": "high", "aliases": ["kulai"]},
+    {"id": "senai_north", "name": "Senai Utara", "exit": 253, "km": 19.25, "lat": 1.60051, "lon": 103.61453, "kind": "interchange", "lanes": 6, "plaza": true, "demand": "high", "aliases": ["senai utara", "senai north", "senai"]},
+    {"id": "skudai_toll", "name": "Skudai Toll Plaza", "km": 14.8, "lat": 1.581686, "lon": 103.646355, "kind": "plaza", "lanes": 8, "plaza": true, "demand": "high", "aliases": ["plaza tol skudai", "skudai toll"]},
+    {"id": "skudai", "name": "Skudai", "exit": 254, "km": 13.1, "lat": 1.5772, "lon": 103.6569, "kind": "interchange", "lanes": 6, "plaza": false, "demand": "high", "aliases": ["skudai"]},
+    {"id": "kempas", "name": "Kempas", "exit": 255, "km": 7.2, "lat": 1.554169, "lon": 103.701317, "kind": "interchange", "lanes": 6, "plaza": true, "demand": "high", "aliases": ["kempas", "plaza tol kempas"]},
+    {"id": "pandan", "name": "Pandan", "exit": 257, "km": 0.0, "lat": 1.5222, "lon": 103.7631, "kind": "interchange", "lanes": 6, "plaza": false, "demand": "high", "aliases": ["pandan", "johor bahru", "jb"]},
+    {"id": "jb_city", "name": "Johor Bahru city centre", "km": null, "lat": 1.4578, "lon": 103.764, "kind": "destination", "aliases": ["jb city", "johor bahru city"]},
+    {"id": "ciq", "name": "CIQ / Sultan Iskandar", "km": null, "lat": 1.4625, "lon": 103.7692, "kind": "destination", "aliases": ["ciq", "bangunan sultan iskandar", "causeway"]}
+  ],
+  "highwaySouthbound": [
+    "seremban", "port_dickson", "senawang", "pedas_linggi", "simpang_ampat", "ayer_keroh", "jasin", "tangkak", "bukit_gambir", "pagoh", "yong_peng_u", "yong_peng_s", "ayer_hitam", "machap", "simpang_renggam", "sedenak", "kulai", "senai_north", "skudai_toll", "skudai", "kempas", "pandan"
+  ],
+  "speedLimitsKmh": {
+    "first_mile": 60,
+    "highway": 110,
+    "highway_default": 110,
+    "plaza": 60,
+    "last_mile": 70
+  }
+}

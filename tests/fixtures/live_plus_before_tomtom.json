@@ -1,0 +1,972 @@
+{
+  "updatedAt": "2026-12-25T00:00:00+00:00",
+  "sources": {
+    "tomtom": {
+      "ok": true,
+      "error": null
+    },
+    "plus": {
+      "ok": true,
+      "error": null,
+      "corridorCount": 1
+    },
+    "weather": {
+      "ok": true,
+      "error": null
+    }
+  },
+  "routes": {
+    "south_seremban_city": {
+      "legs": [
+        {
+          "index": 0,
+          "fromId": "panchor",
+          "toId": "seremban",
+          "lengthMeters": 12000,
+          "liveSeconds": 824.7272727272726,
+          "delaySeconds": 39.27272727272725,
+          "historicSeconds": 848.290909090909,
+          "freeFlowSeconds": 785.4545454545454
+        },
+        {
+          "index": 1,
+          "fromId": "seremban",
+          "toId": "port_dickson",
+          "lengthMeters": 3500.0,
+          "liveSeconds": 132.3,
+          "delaySeconds": 6.299999999999997,
+          "historicSeconds": 136.08,
+          "freeFlowSeconds": 126.00000000000001
+        },
+        {
+          "index": 2,
+          "fromId": "port_dickson",
+          "toId": "senawang",
+          "lengthMeters": 3250.0,
+          "liveSeconds": 122.85000000000001,
+          "delaySeconds": 5.8500000000000085,
+          "historicSeconds": 126.36000000000001,
+          "freeFlowSeconds": 117.0
+        },
+        {
+          "index": 3,
+          "fromId": "senawang",
+          "toId": "pedas_linggi",
+          "lengthMeters": 16449.99999999999,
+          "liveSeconds": 621.8099999999996,
+          "delaySeconds": 29.610000000000014,
+          "historicSeconds": 639.5759999999996,
+          "freeFlowSeconds": 592.1999999999996
+        },
+        {
+          "index": 4,
+          "fromId": "pedas_linggi",
+          "toId": "simpang_ampat",
+          "lengthMeters": 22799.99999999998,
+          "liveSeconds": 861.8399999999993,
+          "delaySeconds": 41.039999999999964,
+          "historicSeconds": 886.4639999999994,
+          "freeFlowSeconds": 820.7999999999994
+        },
+        {
+          "index": 5,
+          "fromId": "simpang_ampat",
+          "toId": "ayer_keroh",
+          "lengthMeters": 21500.0,
+          "liveSeconds": 812.7,
+          "delaySeconds": 38.700000000000045,
+          "historicSeconds": 835.9200000000001,
+          "freeFlowSeconds": 774.0
+        },
+        {
+          "index": 6,
+          "fromId": "ayer_keroh",
+          "toId": "jasin",
+          "lengthMeters": 14800.000000000011,
+          "liveSeconds": 559.4400000000005,
+          "delaySeconds": 26.6400000000001,
+          "historicSeconds": 575.4240000000004,
+          "freeFlowSeconds": 532.8000000000004
+        },
+        {
+          "index": 7,
+          "fromId": "jasin",
+          "toId": "tangkak",
+          "lengthMeters": 11400.000000000005,
+          "liveSeconds": 430.92000000000024,
+          "delaySeconds": 20.52000000000004,
+          "historicSeconds": 443.23200000000026,
+          "freeFlowSeconds": 410.4000000000002
+        },
+        {
+          "index": 8,
+          "fromId": "tangkak",
+          "toId": "bukit_gambir",
+          "lengthMeters": 12099.999999999995,
+          "liveSeconds": 457.3799999999998,
+          "delaySeconds": 21.78000000000003,
+          "historicSeconds": 470.4479999999998,
+          "freeFlowSeconds": 435.5999999999998
+        },
+        {
+          "index": 9,
+          "fromId": "bukit_gambir",
+          "toId": "pagoh",
+          "lengthMeters": 14799.999999999984,
+          "liveSeconds": 559.4399999999994,
+          "delaySeconds": 26.639999999999986,
+          "historicSeconds": 575.4239999999994,
+          "freeFlowSeconds": 532.7999999999994
+        },
+        {
+          "index": 10,
+          "fromId": "pagoh",
+          "toId": "yong_peng_u",
+          "lengthMeters": 43000.000000000015,
+          "liveSeconds": 1625.4000000000008,
+          "delaySeconds": 77.40000000000009,
+          "historicSeconds": 1671.8400000000008,
+          "freeFlowSeconds": 1548.0000000000007
+        },
+        {
+          "index": 11,
+          "fromId": "yong_peng_u",
+          "toId": "yong_peng_s",
+          "lengthMeters": 4750.0,
+          "liveSeconds": 179.55,
+          "delaySeconds": 8.550000000000011,
+          "historicSeconds": 184.68,
+          "freeFlowSeconds": 171.0
+        },
+        {
+          "index": 12,
+          "fromId": "yong_peng_s",
+          "toId": "ayer_hitam",
+          "lengthMeters": 14329.999999999998,
+          "liveSeconds": 541.6739999999999,
+          "delaySeconds": 25.793999999999983,
+          "historicSeconds": 557.1503999999999,
+          "freeFlowSeconds": 515.8799999999999
+        },
+        {
+          "index": 13,
+          "fromId": "ayer_hitam",
+          "toId": "machap",
+          "lengthMeters": 7530.000000000001,
+          "liveSeconds": 284.63400000000007,
+          "delaySeconds": 13.55400000000003,
+          "historicSeconds": 292.7664000000001,
+          "freeFlowSeconds": 271.08000000000004
+        },
+        {
+          "index": 14,
+          "fromId": "machap",
+          "toId": "simpang_renggam",
+          "lengthMeters": 13909.999999999996,
+          "liveSeconds": 525.7979999999999,
+          "delaySeconds": 25.03800000000001,
+          "historicSeconds": 540.8207999999998,
+          "freeFlowSeconds": 500.7599999999999
+        },
+        {
+          "index": 15,
+          "fromId": "simpang_renggam",
+          "toId": "sedenak",
+          "lengthMeters": 17430.0,
+          "liveSeconds": 658.854,
+          "delaySeconds": 31.374000000000024,
+          "historicSeconds": 677.6784,
+          "freeFlowSeconds": 627.48
+        },
+        {
+          "index": 16,
+          "fromId": "sedenak",
+          "toId": "kulai",
+          "lengthMeters": 13540.000000000002,
+          "liveSeconds": 511.81200000000007,
+          "delaySeconds": 24.372000000000014,
+          "historicSeconds": 526.4352000000001,
+          "freeFlowSeconds": 487.44000000000005
+        },
+        {
+          "index": 17,
+          "fromId": "kulai",
+          "toId": "senai_north",
+          "lengthMeters": 8559.999999999998,
+          "liveSeconds": 323.5679999999999,
+          "delaySeconds": 15.408000000000015,
+          "historicSeconds": 332.8127999999999,
+          "freeFlowSeconds": 308.1599999999999
+        },
+        {
+          "index": 18,
+          "fromId": "senai_north",
+          "toId": "skudai_toll",
+          "lengthMeters": 4449.999999999999,
+          "liveSeconds": 168.20999999999998,
+          "delaySeconds": 8.01000000000002,
+          "historicSeconds": 173.01599999999996,
+          "freeFlowSeconds": 160.19999999999996
+        },
+        {
+          "index": 19,
+          "fromId": "skudai_toll",
+          "toId": "skudai",
+          "lengthMeters": 1700.0000000000011,
+          "liveSeconds": 64.26000000000005,
+          "delaySeconds": 3.0600000000000094,
+          "historicSeconds": 66.09600000000005,
+          "freeFlowSeconds": 61.20000000000004
+        },
+        {
+          "index": 20,
+          "fromId": "skudai",
+          "toId": "kempas",
+          "lengthMeters": 5899.999999999999,
+          "liveSeconds": 223.01999999999998,
+          "delaySeconds": 10.620000000000005,
+          "historicSeconds": 229.392,
+          "freeFlowSeconds": 212.39999999999998
+        },
+        {
+          "index": 21,
+          "fromId": "kempas",
+          "toId": "pandan",
+          "lengthMeters": 7200.0,
+          "liveSeconds": 272.1600000000001,
+          "delaySeconds": 12.960000000000036,
+          "historicSeconds": 279.9360000000001,
+          "freeFlowSeconds": 259.20000000000005
+        },
+        {
+          "index": 22,
+          "fromId": "pandan",
+          "toId": "jb_city",
+          "lengthMeters": 12000,
+          "liveSeconds": 824.7272727272726,
+          "delaySeconds": 39.27272727272725,
+          "historicSeconds": 848.290909090909,
+          "freeFlowSeconds": 785.4545454545454
+        }
+      ],
+      "liveSeconds": 11587.074545454545,
+      "historicSeconds": 11918.133818181817,
+      "freeFlowSeconds": 11035.30909090909,
+      "delaySeconds": 551.765454545455
+    },
+    "south_senawang_ciq": {
+      "legs": [
+        {
+          "index": 0,
+          "fromId": "panchor",
+          "toId": "senawang",
+          "lengthMeters": 12000,
+          "liveSeconds": 824.7272727272726,
+          "delaySeconds": 39.27272727272725,
+          "historicSeconds": 848.290909090909,
+          "freeFlowSeconds": 785.4545454545454
+        },
+        {
+          "index": 1,
+          "fromId": "senawang",
+          "toId": "pedas_linggi",
+          "lengthMeters": 16449.99999999999,
+          "liveSeconds": 621.8099999999996,
+          "delaySeconds": 29.610000000000014,
+          "historicSeconds": 639.5759999999996,
+          "freeFlowSeconds": 592.1999999999996
+        },
+        {
+          "index": 2,
+          "fromId": "pedas_linggi",
+          "toId": "simpang_ampat",
+          "lengthMeters": 22799.99999999998,
+          "liveSeconds": 861.8399999999993,
+          "delaySeconds": 41.039999999999964,
+          "historicSeconds": 886.4639999999994,
+          "freeFlowSeconds": 820.7999999999994
+        },
+        {
+          "index": 3,
+          "fromId": "simpang_ampat",
+          "toId": "ayer_keroh",
+          "lengthMeters": 21500.0,
+          "liveSeconds": 812.7,
+          "delaySeconds": 38.700000000000045,
+          "historicSeconds": 835.9200000000001,
+          "freeFlowSeconds": 774.0
+        },
+        {
+          "index": 4,
+          "fromId": "ayer_keroh",
+          "toId": "jasin",
+          "lengthMeters": 14800.000000000011,
+          "liveSeconds": 559.4400000000005,
+          "delaySeconds": 26.6400000000001,
+          "historicSeconds": 575.4240000000004,
+          "freeFlowSeconds": 532.8000000000004
+        },
+        {
+          "index": 5,
+          "fromId": "jasin",
+          "toId": "tangkak",
+          "lengthMeters": 11400.000000000005,
+          "liveSeconds": 430.92000000000024,
+          "delaySeconds": 20.52000000000004,
+          "historicSeconds": 443.23200000000026,
+          "freeFlowSeconds": 410.4000000000002
+        },
+        {
+          "index": 6,
+          "fromId": "tangkak",
+          "toId": "bukit_gambir",
+          "lengthMeters": 12099.999999999995,
+          "liveSeconds": 457.3799999999998,
+          "delaySeconds": 21.78000000000003,
+          "historicSeconds": 470.4479999999998,
+          "freeFlowSeconds": 435.5999999999998
+        },
+        {
+          "index": 7,
+          "fromId": "bukit_gambir",
+          "toId": "pagoh",
+          "lengthMeters": 14799.999999999984,
+          "liveSeconds": 559.4399999999994,
+          "delaySeconds": 26.639999999999986,
+          "historicSeconds": 575.4239999999994,
+          "freeFlowSeconds": 532.7999999999994
+        },
+        {
+          "index": 8,
+          "fromId": "pagoh",
+          "toId": "yong_peng_u",
+          "lengthMeters": 43000.000000000015,
+          "liveSeconds": 1625.4000000000008,
+          "delaySeconds": 77.40000000000009,
+          "historicSeconds": 1671.8400000000008,
+          "freeFlowSeconds": 1548.0000000000007
+        },
+        {
+          "index": 9,
+          "fromId": "yong_peng_u",
+          "toId": "yong_peng_s",
+          "lengthMeters": 4750.0,
+          "liveSeconds": 179.55,
+          "delaySeconds": 8.550000000000011,
+          "historicSeconds": 184.68,
+          "freeFlowSeconds": 171.0
+        },
+        {
+          "index": 10,
+          "fromId": "yong_peng_s",
+          "toId": "ayer_hitam",
+          "lengthMeters": 14329.999999999998,
+          "liveSeconds": 541.6739999999999,
+          "delaySeconds": 25.793999999999983,
+          "historicSeconds": 557.1503999999999,
+          "freeFlowSeconds": 515.8799999999999
+        },
+        {
+          "index": 11,
+          "fromId": "ayer_hitam",
+          "toId": "machap",
+          "lengthMeters": 7530.000000000001,
+          "liveSeconds": 284.63400000000007,
+          "delaySeconds": 13.55400000000003,
+          "historicSeconds": 292.7664000000001,
+          "freeFlowSeconds": 271.08000000000004
+        },
+        {
+          "index": 12,
+          "fromId": "machap",
+          "toId": "simpang_renggam",
+          "lengthMeters": 13909.999999999996,
+          "liveSeconds": 525.7979999999999,
+          "delaySeconds": 25.03800000000001,
+          "historicSeconds": 540.8207999999998,
+          "freeFlowSeconds": 500.7599999999999
+        },
+        {
+          "index": 13,
+          "fromId": "simpang_renggam",
+          "toId": "sedenak",
+          "lengthMeters": 17430.0,
+          "liveSeconds": 658.854,
+          "delaySeconds": 31.374000000000024,
+          "historicSeconds": 677.6784,
+          "freeFlowSeconds": 627.48
+        },
+        {
+          "index": 14,
+          "fromId": "sedenak",
+          "toId": "kulai",
+          "lengthMeters": 13540.000000000002,
+          "liveSeconds": 511.81200000000007,
+          "delaySeconds": 24.372000000000014,
+          "historicSeconds": 526.4352000000001,
+          "freeFlowSeconds": 487.44000000000005
+        },
+        {
+          "index": 15,
+          "fromId": "kulai",
+          "toId": "senai_north",
+          "lengthMeters": 8559.999999999998,
+          "liveSeconds": 323.5679999999999,
+          "delaySeconds": 15.408000000000015,
+          "historicSeconds": 332.8127999999999,
+          "freeFlowSeconds": 308.1599999999999
+        },
+        {
+          "index": 16,
+          "fromId": "senai_north",
+          "toId": "skudai_toll",
+          "lengthMeters": 4449.999999999999,
+          "liveSeconds": 168.20999999999998,
+          "delaySeconds": 8.01000000000002,
+          "historicSeconds": 173.01599999999996,
+          "freeFlowSeconds": 160.19999999999996
+        },
+        {
+          "index": 17,
+          "fromId": "skudai_toll",
+          "toId": "skudai",
+          "lengthMeters": 1700.0000000000011,
+          "liveSeconds": 64.26000000000005,
+          "delaySeconds": 3.0600000000000094,
+          "historicSeconds": 66.09600000000005,
+          "freeFlowSeconds": 61.20000000000004
+        },
+        {
+          "index": 18,
+          "fromId": "skudai",
+          "toId": "kempas",
+          "lengthMeters": 5899.999999999999,
+          "liveSeconds": 223.01999999999998,
+          "delaySeconds": 10.620000000000005,
+          "historicSeconds": 229.392,
+          "freeFlowSeconds": 212.39999999999998
+        },
+        {
+          "index": 19,
+          "fromId": "kempas",
+          "toId": "pandan",
+          "lengthMeters": 7200.0,
+          "liveSeconds": 272.1600000000001,
+          "delaySeconds": 12.960000000000036,
+          "historicSeconds": 279.9360000000001,
+          "freeFlowSeconds": 259.20000000000005
+        },
+        {
+          "index": 20,
+          "fromId": "pandan",
+          "toId": "ciq",
+          "lengthMeters": 12000,
+          "liveSeconds": 824.7272727272726,
+          "delaySeconds": 39.27272727272725,
+          "historicSeconds": 848.290909090909,
+          "freeFlowSeconds": 785.4545454545454
+        }
+      ],
+      "liveSeconds": 11331.924545454545,
+      "historicSeconds": 11655.693818181819,
+      "freeFlowSeconds": 10792.30909090909,
+      "delaySeconds": 539.6154545454549
+    },
+    "north_city": {
+      "legs": [
+        {
+          "index": 0,
+          "fromId": "jb_city",
+          "toId": "pandan",
+          "lengthMeters": 12000,
+          "liveSeconds": 824.7272727272726,
+          "delaySeconds": 39.27272727272725,
+          "historicSeconds": 848.290909090909,
+          "freeFlowSeconds": 785.4545454545454
+        },
+        {
+          "index": 1,
+          "fromId": "pandan",
+          "toId": "kempas",
+          "lengthMeters": 7200.0,
+          "liveSeconds": 272.1600000000001,
+          "delaySeconds": 12.960000000000036,
+          "historicSeconds": 279.9360000000001,
+          "freeFlowSeconds": 259.20000000000005
+        },
+        {
+          "index": 2,
+          "fromId": "kempas",
+          "toId": "skudai",
+          "lengthMeters": 5899.999999999999,
+          "liveSeconds": 223.01999999999998,
+          "delaySeconds": 10.620000000000005,
+          "historicSeconds": 229.392,
+          "freeFlowSeconds": 212.39999999999998
+        },
+        {
+          "index": 3,
+          "fromId": "skudai",
+          "toId": "skudai_toll",
+          "lengthMeters": 1700.0000000000011,
+          "liveSeconds": 64.26000000000005,
+          "delaySeconds": 3.0600000000000094,
+          "historicSeconds": 66.09600000000005,
+          "freeFlowSeconds": 61.20000000000004
+        },
+        {
+          "index": 4,
+          "fromId": "skudai_toll",
+          "toId": "senai_north",
+          "lengthMeters": 4449.999999999999,
+          "liveSeconds": 168.20999999999998,
+          "delaySeconds": 8.01000000000002,
+          "historicSeconds": 173.01599999999996,
+          "freeFlowSeconds": 160.19999999999996
+        },
+        {
+          "index": 5,
+          "fromId": "senai_north",
+          "toId": "kulai",
+          "lengthMeters": 8559.999999999998,
+          "liveSeconds": 323.5679999999999,
+          "delaySeconds": 15.408000000000015,
+          "historicSeconds": 332.8127999999999,
+          "freeFlowSeconds": 308.1599999999999
+        },
+        {
+          "index": 6,
+          "fromId": "kulai",
+          "toId": "sedenak",
+          "lengthMeters": 13540.000000000002,
+          "liveSeconds": 511.81200000000007,
+          "delaySeconds": 24.372000000000014,
+          "historicSeconds": 526.4352000000001,
+          "freeFlowSeconds": 487.44000000000005
+        },
+        {
+          "index": 7,
+          "fromId": "sedenak",
+          "toId": "simpang_renggam",
+          "lengthMeters": 17430.0,
+          "liveSeconds": 658.854,
+          "delaySeconds": 31.374000000000024,
+          "historicSeconds": 677.6784,
+          "freeFlowSeconds": 627.48
+        },
+        {
+          "index": 8,
+          "fromId": "simpang_renggam",
+          "toId": "machap",
+          "lengthMeters": 13909.999999999996,
+          "liveSeconds": 525.7979999999999,
+          "delaySeconds": 25.03800000000001,
+          "historicSeconds": 540.8207999999998,
+          "freeFlowSeconds": 500.7599999999999
+        },
+        {
+          "index": 9,
+          "fromId": "machap",
+          "toId": "ayer_hitam",
+          "lengthMeters": 7530.000000000001,
+          "liveSeconds": 284.63400000000007,
+          "delaySeconds": 13.55400000000003,
+          "historicSeconds": 292.7664000000001,
+          "freeFlowSeconds": 271.08000000000004
+        },
+        {
+          "index": 10,
+          "fromId": "ayer_hitam",
+          "toId": "yong_peng_s",
+          "lengthMeters": 14329.999999999998,
+          "liveSeconds": 541.6739999999999,
+          "delaySeconds": 25.793999999999983,
+          "historicSeconds": 557.1503999999999,
+          "freeFlowSeconds": 515.8799999999999
+        },
+        {
+          "index": 11,
+          "fromId": "yong_peng_s",
+          "toId": "yong_peng_u",
+          "lengthMeters": 4750.0,
+          "liveSeconds": 179.55,
+          "delaySeconds": 8.550000000000011,
+          "historicSeconds": 184.68,
+          "freeFlowSeconds": 171.0
+        },
+        {
+          "index": 12,
+          "fromId": "yong_peng_u",
+          "toId": "pagoh",
+          "lengthMeters": 43000.000000000015,
+          "liveSeconds": 1625.4000000000008,
+          "delaySeconds": 77.40000000000009,
+          "historicSeconds": 1671.8400000000008,
+          "freeFlowSeconds": 1548.0000000000007
+        },
+        {
+          "index": 13,
+          "fromId": "pagoh",
+          "toId": "bukit_gambir",
+          "lengthMeters": 14799.999999999984,
+          "liveSeconds": 559.4399999999994,
+          "delaySeconds": 26.639999999999986,
+          "historicSeconds": 575.4239999999994,
+          "freeFlowSeconds": 532.7999999999994
+        },
+        {
+          "index": 14,
+          "fromId": "bukit_gambir",
+          "toId": "tangkak",
+          "lengthMeters": 12099.999999999995,
+          "liveSeconds": 457.3799999999998,
+          "delaySeconds": 21.78000000000003,
+          "historicSeconds": 470.4479999999998,
+          "freeFlowSeconds": 435.5999999999998
+        },
+        {
+          "index": 15,
+          "fromId": "tangkak",
+          "toId": "jasin",
+          "lengthMeters": 11400.000000000005,
+          "liveSeconds": 430.92000000000024,
+          "delaySeconds": 20.52000000000004,
+          "historicSeconds": 443.23200000000026,
+          "freeFlowSeconds": 410.4000000000002
+        },
+        {
+          "index": 16,
+          "fromId": "jasin",
+          "toId": "ayer_keroh",
+          "lengthMeters": 14800.000000000011,
+          "liveSeconds": 559.4400000000005,
+          "delaySeconds": 26.6400000000001,
+          "historicSeconds": 575.4240000000004,
+          "freeFlowSeconds": 532.8000000000004
+        },
+        {
+          "index": 17,
+          "fromId": "ayer_keroh",
+          "toId": "simpang_ampat",
+          "lengthMeters": 21500.0,
+          "liveSeconds": 812.7,
+          "delaySeconds": 38.700000000000045,
+          "historicSeconds": 835.9200000000001,
+          "freeFlowSeconds": 774.0
+        },
+        {
+          "index": 18,
+          "fromId": "simpang_ampat",
+          "toId": "pedas_linggi",
+          "lengthMeters": 22799.99999999998,
+          "liveSeconds": 861.8399999999993,
+          "delaySeconds": 41.039999999999964,
+          "historicSeconds": 886.4639999999994,
+          "freeFlowSeconds": 820.7999999999994
+        },
+        {
+          "index": 19,
+          "fromId": "pedas_linggi",
+          "toId": "senawang",
+          "lengthMeters": 16449.99999999999,
+          "liveSeconds": 621.8099999999996,
+          "delaySeconds": 29.610000000000014,
+          "historicSeconds": 639.5759999999996,
+          "freeFlowSeconds": 592.1999999999996
+        },
+        {
+          "index": 20,
+          "fromId": "senawang",
+          "toId": "port_dickson",
+          "lengthMeters": 3250.0,
+          "liveSeconds": 122.85000000000001,
+          "delaySeconds": 5.8500000000000085,
+          "historicSeconds": 126.36000000000001,
+          "freeFlowSeconds": 117.0
+        },
+        {
+          "index": 21,
+          "fromId": "port_dickson",
+          "toId": "seremban",
+          "lengthMeters": 3500.0,
+          "liveSeconds": 132.3,
+          "delaySeconds": 6.299999999999997,
+          "historicSeconds": 136.08,
+          "freeFlowSeconds": 126.00000000000001
+        },
+        {
+          "index": 22,
+          "fromId": "seremban",
+          "toId": "panchor",
+          "lengthMeters": 12000,
+          "liveSeconds": 824.7272727272726,
+          "delaySeconds": 39.27272727272725,
+          "historicSeconds": 848.290909090909,
+          "freeFlowSeconds": 785.4545454545454
+        }
+      ],
+      "liveSeconds": 11587.074545454545,
+      "historicSeconds": 11918.133818181817,
+      "freeFlowSeconds": 11035.30909090909,
+      "delaySeconds": 551.765454545455
+    },
+    "north_ciq": {
+      "legs": [
+        {
+          "index": 0,
+          "fromId": "ciq",
+          "toId": "pandan",
+          "lengthMeters": 12000,
+          "liveSeconds": 824.7272727272726,
+          "delaySeconds": 39.27272727272725,
+          "historicSeconds": 848.290909090909,
+          "freeFlowSeconds": 785.4545454545454
+        },
+        {
+          "index": 1,
+          "fromId": "pandan",
+          "toId": "kempas",
+          "lengthMeters": 7200.0,
+          "liveSeconds": 272.1600000000001,
+          "delaySeconds": 12.960000000000036,
+          "historicSeconds": 279.9360000000001,
+          "freeFlowSeconds": 259.20000000000005
+        },
+        {
+          "index": 2,
+          "fromId": "kempas",
+          "toId": "skudai",
+          "lengthMeters": 5899.999999999999,
+          "liveSeconds": 223.01999999999998,
+          "delaySeconds": 10.620000000000005,
+          "historicSeconds": 229.392,
+          "freeFlowSeconds": 212.39999999999998
+        },
+        {
+          "index": 3,
+          "fromId": "skudai",
+          "toId": "skudai_toll",
+          "lengthMeters": 1700.0000000000011,
+          "liveSeconds": 64.26000000000005,
+          "delaySeconds": 3.0600000000000094,
+          "historicSeconds": 66.09600000000005,
+          "freeFlowSeconds": 61.20000000000004
+        },
+        {
+          "index": 4,
+          "fromId": "skudai_toll",
+          "toId": "senai_north",
+          "lengthMeters": 4449.999999999999,
+          "liveSeconds": 168.20999999999998,
+          "delaySeconds": 8.01000000000002,
+          "historicSeconds": 173.01599999999996,
+          "freeFlowSeconds": 160.19999999999996
+        },
+        {
+          "index": 5,
+          "fromId": "senai_north",
+          "toId": "kulai",
+          "lengthMeters": 8559.999999999998,
+          "liveSeconds": 323.5679999999999,
+          "delaySeconds": 15.408000000000015,
+          "historicSeconds": 332.8127999999999,
+          "freeFlowSeconds": 308.1599999999999
+        },
+        {
+          "index": 6,
+          "fromId": "kulai",
+          "toId": "sedenak",
+          "lengthMeters": 13540.000000000002,
+          "liveSeconds": 511.81200000000007,
+          "delaySeconds": 24.372000000000014,
+          "historicSeconds": 526.4352000000001,
+          "freeFlowSeconds": 487.44000000000005
+        },
+        {
+          "index": 7,
+          "fromId": "sedenak",
+          "toId": "simpang_renggam",
+          "lengthMeters": 17430.0,
+          "liveSeconds": 658.854,
+          "delaySeconds": 31.374000000000024,
+          "historicSeconds": 677.6784,
+          "freeFlowSeconds": 627.48
+        },
+        {
+          "index": 8,
+          "fromId": "simpang_renggam",
+          "toId": "machap",
+          "lengthMeters": 13909.999999999996,
+          "liveSeconds": 525.7979999999999,
+          "delaySeconds": 25.03800000000001,
+          "historicSeconds": 540.8207999999998,
+          "freeFlowSeconds": 500.7599999999999
+        },
+        {
+          "index": 9,
+          "fromId": "machap",
+          "toId": "ayer_hitam",
+          "lengthMeters": 7530.000000000001,
+          "liveSeconds": 284.63400000000007,
+          "delaySeconds": 13.55400000000003,
+          "historicSeconds": 292.7664000000001,
+          "freeFlowSeconds": 271.08000000000004
+        },
+        {
+          "index": 10,
+          "fromId": "ayer_hitam",
+          "toId": "yong_peng_s",
+          "lengthMeters": 14329.999999999998,
+          "liveSeconds": 541.6739999999999,
+          "delaySeconds": 25.793999999999983,
+          "historicSeconds": 557.1503999999999,
+          "freeFlowSeconds": 515.8799999999999
+        },
+        {
+          "index": 11,
+          "fromId": "yong_peng_s",
+          "toId": "yong_peng_u",
+          "lengthMeters": 4750.0,
+          "liveSeconds": 179.55,
+          "delaySeconds": 8.550000000000011,
+          "historicSeconds": 184.68,
+          "freeFlowSeconds": 171.0
+        },
+        {
+          "index": 12,
+          "fromId": "yong_peng_u",
+          "toId": "pagoh",
+          "lengthMeters": 43000.000000000015,
+          "liveSeconds": 1625.4000000000008,
+          "delaySeconds": 77.40000000000009,
+          "historicSeconds": 1671.8400000000008,
+          "freeFlowSeconds": 1548.0000000000007
+        },
+        {
+          "index": 13,
+          "fromId": "pagoh",
+          "toId": "bukit_gambir",
+          "lengthMeters": 14799.999999999984,
+          "liveSeconds": 559.4399999999994,
+          "delaySeconds": 26.639999999999986,
+          "historicSeconds": 575.4239999999994,
+          "freeFlowSeconds": 532.7999999999994
+        },
+        {
+          "index": 14,
+          "fromId": "bukit_gambir",
+          "toId": "tangkak",
+          "lengthMeters": 12099.999999999995,
+          "liveSeconds": 457.3799999999998,
+          "delaySeconds": 21.78000000000003,
+          "historicSeconds": 470.4479999999998,
+          "freeFlowSeconds": 435.5999999999998
+        },
+        {
+          "index": 15,
+          "fromId": "tangkak",
+          "toId": "jasin",
+          "lengthMeters": 11400.000000000005,
+          "liveSeconds": 430.92000000000024,
+          "delaySeconds": 20.52000000000004,
+          "historicSeconds": 443.23200000000026,
+          "freeFlowSeconds": 410.4000000000002
+        },
+        {
+          "index": 16,
+          "fromId": "jasin",
+          "toId": "ayer_keroh",
+          "lengthMeters": 14800.000000000011,
+          "liveSeconds": 559.4400000000005,
+          "delaySeconds": 26.6400000000001,
+          "historicSeconds": 575.4240000000004,
+          "freeFlowSeconds": 532.8000000000004
+        },
+        {
+          "index": 17,
+          "fromId": "ayer_keroh",
+          "toId": "simpang_ampat",
+          "lengthMeters": 21500.0,
+          "liveSeconds": 812.7,
+          "delaySeconds": 38.700000000000045,
+          "historicSeconds": 835.9200000000001,
+          "freeFlowSeconds": 774.0
+        },
+        {
+          "index": 18,
+          "fromId": "simpang_ampat",
+          "toId": "pedas_linggi",
+          "lengthMeters": 22799.99999999998,
+          "liveSeconds": 861.8399999999993,
+          "delaySeconds": 41.039999999999964,
+          "historicSeconds": 886.4639999999994,
+          "freeFlowSeconds": 820.7999999999994
+        },
+        {
+          "index": 19,
+          "fromId": "pedas_linggi",
+          "toId": "senawang",
+          "lengthMeters": 16449.99999999999,
+          "liveSeconds": 621.8099999999996,
+          "delaySeconds": 29.610000000000014,
+          "historicSeconds": 639.5759999999996,
+          "freeFlowSeconds": 592.1999999999996
+        },
+        {
+          "index": 20,
+          "fromId": "senawang",
+          "toId": "port_dickson",
+          "lengthMeters": 3250.0,
+          "liveSeconds": 122.85000000000001,
+          "delaySeconds": 5.8500000000000085,
+          "historicSeconds": 126.36000000000001,
+          "freeFlowSeconds": 117.0
+        },
+        {
+          "index": 21,
+          "fromId": "port_dickson",
+          "toId": "seremban",
+          "lengthMeters": 3500.0,
+          "liveSeconds": 132.3,
+          "delaySeconds": 6.299999999999997,
+          "historicSeconds": 136.08,
+          "freeFlowSeconds": 126.00000000000001
+        },
+        {
+          "index": 22,
+          "fromId": "seremban",
+          "toId": "panchor",
+          "lengthMeters": 12000,
+          "liveSeconds": 824.7272727272726,
+          "delaySeconds": 39.27272727272725,
+          "historicSeconds": 848.290909090909,
+          "freeFlowSeconds": 785.4545454545454
+        }
+      ],
+      "liveSeconds": 11587.074545454545,
+      "historicSeconds": 11918.133818181817,
+      "freeFlowSeconds": 11035.30909090909,
+      "delaySeconds": 551.765454545455
+    }
+  },
+  "plusIncidents": [
+    {
+      "text": "Awas! Kemalangan Km 193.2 Arah Selatan dari Ayer Keroh ke Jasin. Trafik sesak.",
+      "kmFrom": 193.2,
+      "kmTo": 193.2,
+      "direction": "southbound",
+      "flow": "heavy",
+      "type": "accident",
+      "cleared": false,
+      "onCorridor": true,
+      "segmentIds": [
+        "ayer_keroh->jasin",
+        "jasin->ayer_keroh"
+      ]
+    }
+  ],
+  "weather": {
+    "warnings": [],
+    "rainAffectingCorridor": false
+  }
+}

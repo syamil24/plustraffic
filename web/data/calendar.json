@@ -1,0 +1,41 @@
+{
+  "timezone": "Asia/Kuala_Lumpur",
+  "publicHolidays": [
+    "2026-01-01", "2026-02-01", "2026-02-02", "2026-02-17", "2026-02-18",
+    "2026-03-21", "2026-03-22", "2026-05-01", "2026-05-27", "2026-05-31",
+    "2026-06-01", "2026-08-31", "2026-09-16", "2026-11-08", "2026-12-25",
+    "2027-01-01", "2027-02-06", "2027-02-07", "2027-02-08", "2027-03-10",
+    "2027-03-11", "2027-05-01", "2027-05-17", "2027-05-20", "2027-06-06",
+    "2027-08-31", "2027-09-16", "2027-10-28", "2027-12-25"
+  ],
+  "schoolHolidayRanges": [
+    {"from": "2026-03-20", "to": "2026-03-28", "label": "School holiday"},
+    {"from": "2026-05-23", "to": "2026-06-07", "label": "School holiday"},
+    {"from": "2026-08-29", "to": "2026-09-06", "label": "School holiday"},
+    {"from": "2026-12-05", "to": "2026-12-31", "label": "Year-end school holiday"},
+    {"from": "2027-01-01", "to": "2027-01-02", "label": "Year-end school holiday"}
+  ],
+  "festiveWindows": [
+    {"from": "2026-02-14", "to": "2026-02-16", "kind": "outbound", "label": "CNY outbound"},
+    {"from": "2026-02-18", "to": "2026-02-22", "kind": "return", "label": "CNY return"},
+    {"from": "2026-03-19", "to": "2026-03-21", "kind": "outbound", "label": "Hari Raya outbound"},
+    {"from": "2026-03-23", "to": "2026-03-24", "kind": "return", "label": "Hari Raya return"},
+    {"from": "2026-11-06", "to": "2026-11-08", "kind": "outbound", "label": "Deepavali outbound"},
+    {"from": "2026-11-09", "to": "2026-11-10", "kind": "return", "label": "Deepavali return"},
+    {"from": "2026-12-23", "to": "2026-12-26", "kind": "outbound", "label": "Christmas outbound"},
+    {"from": "2026-12-27", "to": "2026-12-28", "kind": "return", "label": "Christmas return"},
+    {"from": "2026-12-31", "to": "2027-01-02", "kind": "outbound", "label": "New Year outbound"},
+    {"from": "2027-01-03", "to": "2027-01-03", "kind": "return", "label": "New Year return"}
+  ],
+  "multipliers": {
+    "weekdayPeakJb": 1.12,
+    "fridaySouthboundEvening": 1.22,
+    "sundayNorthboundEvening": 1.22,
+    "weekend": 1.08,
+    "publicHoliday": 1.15,
+    "schoolHoliday": 1.1,
+    "festiveOutboundSouthbound": 1.38,
+    "festiveReturnNorthbound": 1.38,
+    "festiveOpposite": 1.12
+  }
+}

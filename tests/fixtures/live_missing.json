@@ -1,0 +1,24 @@
+{
+  "updatedAt": "2026-12-25T00:00:00+00:00",
+  "sources": {
+    "tomtom": {
+      "ok": false,
+      "error": "missing"
+    },
+    "plus": {
+      "ok": true,
+      "error": null,
+      "corridorCount": 0
+    },
+    "weather": {
+      "ok": true,
+      "error": null
+    }
+  },
+  "routes": {},
+  "plusIncidents": [],
+  "weather": {
+    "warnings": [],
+    "rainAffectingCorridor": false
+  }
+}

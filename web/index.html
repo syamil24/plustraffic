@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PLUS Seremban–JB Traffic Estimator</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <p class="eyebrow">Taman Panchor Jaya ↔ Johor Bahru</p>
+      <h1>PLUS corridor estimator</h1>
+      <p class="lede">
+        Predicts the traffic you will meet when you arrive at each stretch, using
+        live TomTom speeds, public PLUS incident reports, interchange inflow, and
+        later arrival times.
+      </p>
+    </header>
+
+    <main>
+      <section class="card controls">
+        <button id="refreshBtn" class="primary" type="button">Check live traffic</button>
+        <p id="refreshStatus" class="status">Page load uses the last snapshot only. TomTom is called only when you press the button.</p>
+        <div class="btn-row" role="group" aria-label="Direction">
+          <button id="dirSouth" class="toggle active" type="button">To Johor Bahru</button>
+          <button id="dirNorth" class="toggle" type="button">To Taman Panchor Jaya</button>
+        </div>
+        <div class="btn-row" role="group" aria-label="JB destination">
+          <button id="destCity" class="toggle active" type="button">JB city centre</button>
+          <button id="destCiq" class="toggle" type="button">CIQ / Sultan Iskandar</button>
+        </div>
+        <div class="btn-row" role="group" aria-label="Departure">
+          <button id="leaveNow" class="toggle active" type="button">Leave now</button>
+          <button id="leaveLater" class="toggle" type="button">Leave later</button>
+        </div>
+        <label id="laterWrap" class="later hidden">
+          Departure time
+          <input id="departAt" type="datetime-local" />
+        </label>
+      </section>
+
+      <section class="card result">
+        <p id="freshness" class="status">Loading last snapshot…</p>
+        <p id="staleWarn" class="warn hidden">Cached live data is stale. Press Check live traffic for a new snapshot.</p>
+        <div class="eta-grid">
+          <div>
+            <p class="label">Predicted duration</p>
+            <p id="predictedEta" class="big">—</p>
+          </div>
+          <div>
+            <p class="label">Arrival</p>
+            <p id="arriveAt" class="big">—</p>
+          </div>
+        </div>
+        <p id="snapshotCompare" class="compare"></p>
+        <p id="entryChoice" class="status"></p>
+        <p id="confidence" class="status"></p>
+        <div id="corridorStrip" class="strip" aria-label="Corridor delay when you arrive"></div>
+        <div class="legend" aria-label="Traffic colour legend">
+          <span><i class="dot green"></i> Flowing</span>
+          <span><i class="dot yellow"></i> Building</span>
+          <span><i class="dot red"></i> Heavy</span>
+        </div>
+        <p class="status">Each toll is coloured by the stretch after that entry, including a slowdown in the middle of the highway.</p>
+        <div id="entryPoints" class="entries" aria-label="Toll entry status"></div>
+      </section>
+
+      <section class="card">
+        <h2>Map</h2>
+        <div id="map"></div>
+        <p class="attrib">Map data © OpenStreetMap contributors</p>
+      </section>
+
+      <section class="card">
+        <h2>Corridor breakdown</h2>
+        <p class="status">Now vs estimate at the time you reach each stretch.</p>
+        <div id="segmentList" class="segments"></div>
+      </section>
+
+      <section class="card">
+        <h2>Incidents on this corridor</h2>
+        <div id="incidentList" class="incidents"></div>
+      </section>
+
+      <section class="card">
+        <h2>Weather, sources, confidence</h2>
+        <div id="sourceList"></div>
+      </section>
+    </main>
+
+    <footer>
+      Personal estimator. Not turn-by-turn navigation. PLUS public reports confirm
+      incidents; they do not replace continuous speed data.
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="eta.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+web/data/history.jsonl
+web/data/profiles.json
+.DS_Store
